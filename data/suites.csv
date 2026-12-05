@@ -1,0 +1,4 @@
+"Status","Start Time","Stop Time","Duration in ms","Parent Suite","Suite","Sub Suite","Test Class","Test Method","Name","Description"
+"passed","Sat Dec 05 11:28:07 UTC 2026","Sat Dec 05 11:28:08 UTC 2026","1044","tests","test_google_search_smoke","","","","test_google_search_box_exists",""
+"passed","Sat Dec 05 11:28:38 UTC 2026","Sat Dec 05 11:28:39 UTC 2026","1151","tests","test_google_search_sanity","","","","test_google_search_box_exists",""
+"passed","Sat Dec 05 11:28:56 UTC 2026","Sat Dec 05 11:28:57 UTC 2026","728","tests","test_google_search_regression","","","","test_google_search_box_exists",""
